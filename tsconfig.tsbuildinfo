@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/config/db.ts","./src/middleware/protects.ts","./src/models/driver.ts","./src/models/route.ts","./src/models/stop.ts","./src/models/user.ts","./src/routes/authroutes.ts","./src/routes/routes.ts","./src/utils/authutils.ts"],"version":"5.8.3"}
